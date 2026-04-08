@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1,tvg-id="没有频道" tvg-name="没有频道" tvg-logo="http://MyTVAdmin/files/Demo_Logo.png" group-title="测试",没有频道
+http://MyTVAdmin/files/Demo_Video.mp4
